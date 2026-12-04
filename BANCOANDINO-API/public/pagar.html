@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco Andino - Pagar QR</title>
+<link rel="stylesheet" href="/pagar.css">
+</head>
+<body>
+<header><h1>Banco Andino</h1><p>Pago con QR</p></header>
+<main>
+  <section id="cobro" class="card oculto"></section>
+  <section id="paso-login" class="card">
+    <h2>Ingresa a tu banca</h2>
+    <label>DNI<input id="dni" inputmode="numeric" maxlength="8" placeholder="8 digitos"></label>
+    <label>Tarjeta<input id="tarjeta" inputmode="numeric" maxlength="16" placeholder="16 digitos"></label>
+    <label>Contrasena<input id="clave" type="password"></label>
+    <button id="btn-login">Ingresar</button>
+  </section>
+  <section id="paso-pago" class="card oculto">
+    <h2>Selecciona la cuenta</h2>
+    <select id="cuenta"></select>
+    <button id="btn-pagar">Pagar ahora</button>
+  </section>
+  <section id="resultado" class="card oculto"></section>
+  <p id="error" class="error"></p>
+</main>
+<script src="/pagar.js"></script>
+</body>
+</html>
